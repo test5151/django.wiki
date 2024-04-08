@@ -17,6 +17,9 @@ def frontpage(request):
     return render(request, "my_project/frontpage.html")
 ```
 
+`my_app\templates\frontpage.html`
+
+
 
 
 
