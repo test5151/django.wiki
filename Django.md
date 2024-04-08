@@ -2,5 +2,7 @@
 
 ## virtualenvのインストール
 
-`pip install virtualenv`
+```
+pip install virtualenv
+```
 
