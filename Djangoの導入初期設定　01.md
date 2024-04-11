@@ -19,6 +19,10 @@ cd myproject
 ```
 source Scripts/activate
 ```
+## ubuntu
+```
+source bin/activate
+```
 
 ### windows
 
